@@ -1,7 +1,7 @@
 # SATCCO API
 
-API própria em Node.js + TypeScript + Express + PostgreSQL para o SATCCO, com autenticação JWT
-feita à mão (sem Supabase). É o backend consumido pelo app Flutter [`satcco_app`](../satcco_app),
+API própria em Node.js + TypeScript + Express + PostgreSQL para o SATCCO, com autenticação JWT.
+É o backend consumido pelo app Flutter [`satcco_app`](../satcco_app),
 substituindo o Firebase (Auth + Firestore) usado originalmente.
 
 ## Stack
