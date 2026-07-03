@@ -1,0 +1,21 @@
+# dependências / build
+node_modules
+dist
+*.tsbuildinfo
+
+# variáveis de ambiente (nunca commitar segredos; .env.example é a exceção)
+.env
+.env.*
+!.env.example
+
+# logs e cobertura de testes
+*.log
+coverage
+
+# artefato gerado a partir da API rodando (ex.: curl .../openapi.json -o openapi.json)
+openapi.json
+
+# SO / editores
+.DS_Store
+.vscode/
+.idea/
