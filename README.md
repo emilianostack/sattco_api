@@ -265,7 +265,7 @@ satcco_api/
 
 ## Consumida pelo app Flutter
 
-O app Flutter [`satcco_app`](../satcco_app) já roda 100% contra esta API (sem Firebase). Pontos
+O app Flutter [`satcco_app`](../satcco_app) já roda 100% contra esta API. Pontos
 que existem especificamente para atender o app:
 
 - **Snapshot de perguntas** (`formulario_perguntas.*_snapshot`): ao montar um formulário
