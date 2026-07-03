@@ -5,8 +5,12 @@ let transporter: ReturnType<typeof nodemailer.createTransport> | null | undefine
 
 const getTransporter = () => {
   if (transporter !== undefined) return transporter;
+
+  // Em teste, nunca envia e-mail de verdade — mesmo que SMTP_EMAIL/SMTP_PASSWORD
+  // estejam definidas no ambiente (ex.: shell do dev, futuro secret de CI).
+  // Testes que precisam simular um envio bem-sucedido usam jest.spyOn no módulo.
   transporter =
-    env.SMTP_EMAIL && env.SMTP_PASSWORD
+    env.NODE_ENV !== "test" && env.SMTP_EMAIL && env.SMTP_PASSWORD
       ? nodemailer.createTransport({
           service: "gmail",
           auth: { user: env.SMTP_EMAIL, pass: env.SMTP_PASSWORD },
